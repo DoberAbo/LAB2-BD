@@ -1,0 +1,45 @@
+1
+a = int(input("Введите первое число: "))
+b = int(input("Введите второе число: "))
+print("Меньшее число:", a if a < b else b)
+
+2
+n = int(input("Введите число: "))
+print("Четное" if n % 2 == 0 else "Нечетное")
+
+3
+n = int(input("Введите N: "))
+print("Сумма:", sum(range(1, n + 1)))
+
+4
+n = int(input("Введите число: "))
+for i in range(1, 11):
+    print(f"{n} x {i} = {n * i}")
+
+5
+n = int(input("Введите число: "))
+fact = 1
+for i in range(1, n + 1):
+    fact *= i
+print("Факториал:", fact)
+
+6
+s = input("Введите строку: ").lower()
+vowels = "аеёиоуыэюя"
+count = sum(1 for c in s if c in vowels)
+print("Гласных букв:", count)
+
+7
+s = input("Введите строку: ")
+print("Обратная строка:", s[::-1])
+
+8
+arr = list(map(int, input("Введите числа через пробел: ").split()))
+print("Максимум:", max(arr))
+
+9
+print("Сумма элементов:", sum(arr))
+
+10
+x = int(input("Введите число для поиска: "))
+print("Найдено" if x in arr else "Не найдено")
